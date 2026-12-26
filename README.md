@@ -4,6 +4,12 @@ A web system for a small dental clinic. Patients book appointments online, the s
 
 Senior project (CSCI490), Lebanese International University.
 
+## Live demo
+
+https://dental-clinic-samahchehade.wasmer.app
+
+To try it, press **Register**, create a patient account with your own email, enter the code you receive, then book an appointment. The doctor and secretary accounts on the live site are private.
+
 ![Home page with the chatbot](docs/screenshots/home.png)
 
 ## Screenshots
@@ -160,7 +166,7 @@ npm run dev
 
 Then open `http://localhost:5173` in your browser. This address works only on your own computer, while the back end and the front end are both running.
 
-**Sample accounts** (from `seed.sql`, for local testing only): `doctor@clinic.com`, `secretary@clinic.com` and `sara@gmail.com`, all with the password `123456`. Change these passwords before putting the system online.
+**Sample accounts** (from `seed.sql`, for local testing only): `doctor@clinic.com`, `secretary@clinic.com` and `sara@gmail.com`, all with the password `123456`. They work only on a local copy, not on the live demo.
 
 ## Security
 
