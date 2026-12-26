@@ -8,17 +8,50 @@ Senior project (CSCI490), Lebanese International University.
 
 ## Screenshots
 
-| Booking an appointment | Doctor dashboard |
-| --- | --- |
-| ![Booking](docs/screenshots/booking.png) | ![Doctor dashboard](docs/screenshots/doctor-dashboard.png) |
+<table>
+<tr><td width="50%" align="center"><b>Booking an appointment</b><br><img src="docs/screenshots/booking.png" alt="Booking an appointment"></td><td width="50%" align="center"><b>Doctor dashboard</b><br><img src="docs/screenshots/doctor-dashboard.png" alt="Doctor dashboard"></td></tr>
+<tr><td width="50%" align="center"><b>Patient file and dental chart</b><br><img src="docs/screenshots/dental-chart.png" alt="Patient file and dental chart"></td><td width="50%" align="center"><b>Payments</b><br><img src="docs/screenshots/payments.png" alt="Payments"></td></tr>
+</table>
 
-| Patient file and dental chart | Payments |
-| --- | --- |
-| ![Dental chart](docs/screenshots/dental-chart.png) | ![Payments](docs/screenshots/payments.png) |
+<table>
+<tr><td colspan="2" align="center"><b>Reminder email (sent at 4 PM the day before)</b><br><img src="docs/screenshots/reminder-email.png" alt="Reminder email (sent at 4 PM the day before)" width="70%"></td></tr>
+</table>
 
-| Reminder email (sent at 4 PM the day before) |
-| --- |
-| ![Reminder email](docs/screenshots/reminder-email.png) |
+<details>
+<summary><b>More screenshots: patient</b></summary>
+<br>
+
+<table>
+<tr><td width="50%" align="center"><b>Register</b><br><img src="docs/screenshots/register.png" alt="Register"></td><td width="50%" align="center"><b>Verification code email</b><br><img src="docs/screenshots/verify-code-email.png" alt="Verification code email"></td></tr>
+<tr><td width="50%" align="center"><b>My appointments</b><br><img src="docs/screenshots/my-appointments.png" alt="My appointments"></td><td width="50%" align="center"><b>My profile</b><br><img src="docs/screenshots/patient-profile.png" alt="My profile"></td></tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>More screenshots: secretary</b></summary>
+<br>
+
+<table>
+<tr><td width="50%" align="center"><b>Dashboard</b><br><img src="docs/screenshots/secretary-dashboard.png" alt="Dashboard"></td><td width="50%" align="center"><b>Calendar</b><br><img src="docs/screenshots/calendar.png" alt="Calendar"></td></tr>
+<tr><td width="50%" align="center"><b>Appointments</b><br><img src="docs/screenshots/appointments.png" alt="Appointments"></td><td width="50%" align="center"><b>Patients</b><br><img src="docs/screenshots/patients.png" alt="Patients"></td></tr>
+<tr><td width="50%" align="center"><b>Reminders</b><br><img src="docs/screenshots/reminders.png" alt="Reminders"></td><td width="50%" align="center"><b>My profile</b><br><img src="docs/screenshots/secretary-profile.png" alt="My profile (Royal colour theme)"></td></tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>More screenshots: doctor</b></summary>
+<br>
+
+<table>
+<tr><td width="50%" align="center"><b>Patient files</b><br><img src="docs/screenshots/patient-files.png" alt="Patient files"></td><td width="50%" align="center"><b>Income report</b><br><img src="docs/screenshots/income.png" alt="Income report"></td></tr>
+<tr><td width="50%" align="center"><b>Working hours</b><br><img src="docs/screenshots/working-hours.png" alt="Working hours"></td><td width="50%" align="center"><b>Secretary accounts</b><br><img src="docs/screenshots/secretary-accounts.png" alt="Secretary accounts"></td></tr>
+<tr><td width="50%" align="center"><b>Chatbot questions</b><br><img src="docs/screenshots/chatbot-questions.png" alt="Chatbot questions"></td><td width="50%" align="center"><b>Reviews</b><br><img src="docs/screenshots/reviews.png" alt="Reviews"></td></tr>
+<tr><td width="50%" align="center"><b>My profile and colour theme</b><br><img src="docs/screenshots/doctor-profile.png" alt="My profile and colour theme"></td><td></td></tr>
+</table>
+
+</details>
 
 ## Features
 
@@ -137,3 +170,9 @@ Open http://localhost:5173
 - All database queries use parameters (no SQL injection)
 - Secret settings live in `.env`, which is never uploaded
 
+## Team
+
+- Samah Chehade
+- Baraa Mokdad
+
+Supervised by Dr. Mohamad El Kadri.
