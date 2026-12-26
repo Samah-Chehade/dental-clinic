@@ -1,9 +1,0 @@
-/* Home v6: the top bar and the footer are both white; the tooth next to "Dental Clinic" beats softly */
-.site-nav, .site-nav.scrolled, .site-footer { background: radial-gradient(520px 90px at 8% 0%, rgba(13,110,253,.16), transparent 70%), radial-gradient(520px 90px at 92% 100%, rgba(102,16,242,.12), transparent 70%), linear-gradient(90deg, #f8fbff 0%, #eef4ff 50%, #f3efff 100%); }
-.site-footer { color: #5b6478; border-top: 1px solid transparent; border-image: linear-gradient(90deg, transparent, rgba(13,110,253,.35), rgba(102,16,242,.35), transparent) 1; padding: 1.1rem 0; }
-.site-footer .ft-row { display: flex !important; justify-content: center; }
-.site-footer .ft-brand { background-image: linear-gradient(100deg, #0D6EFD 0%, #6610F2 45%, #9a6bff 50%, #6610F2 55%, #0D6EFD 100%); }
-.site-footer .ft-brand svg { color: #3B5BFD; }
-.site-nav .brand svg, .site-footer .ft-brand svg { transform-origin: center; animation: toothPulse 1.8s ease-in-out infinite; }
-@keyframes toothPulse { 0%, 100% { transform: scale(1); filter: drop-shadow(0 0 0 rgba(59,91,253,0)); } 50% { transform: scale(1.2); filter: drop-shadow(0 0 7px rgba(59,91,253,.75)); } }
-@media (prefers-reduced-motion: reduce) { .site-nav .brand svg, .site-footer .ft-brand svg { animation: none; } }
