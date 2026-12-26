@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.bak
+patch-*/
+dist/
+.DS_Store

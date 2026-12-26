@@ -1,0 +1,3 @@
+/* Home v7: "Dental Clinic" on the left in the footer (like the top bar), and Login / Register a little to the right */
+.site-footer .ft-row { justify-content: flex-start !important; }
+@media (min-width: 992px) { .site-nav .container > .ms-auto { margin-right: -1.25rem; } }
