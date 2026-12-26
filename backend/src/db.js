@@ -4,12 +4,22 @@ import 'dotenv/config'
 
 
 //msql.create.pool =>  My SQL افتح مجموعة خطوط مع 
-export const pool = mysql.createPool({
-  host: process.env.DB_HOST || '127.0.0.1',
+// على اللابتوب: DB_USER. على Wasmer اسمو DB_USERNAME، فمنقبل الاتنين
+const host = process.env.DB_HOST || '127.0.0.1'
+// إذا الداتابيس مش على نفس الكمبيوتر (يعني على الـ hosting)، منستعمل اتصال مشفّر (SSL)
+const isLocal = ['127.0.0.1', 'localhost'].includes(host)
+
+export const dbOptions = {
+  host,
   port: Number(process.env.DB_PORT || 3306),
-  user: process.env.DB_USER || 'root',
+  user: process.env.DB_USER || process.env.DB_USERNAME || 'root',
   password: process.env.DB_PASSWORD || '',
   database: process.env.DB_NAME || 'dental_clinic',
+  ...(isLocal ? {} : { ssl: { rejectUnauthorized: false } }),
+}
+
+export const pool = mysql.createPool({
+  ...dbOptions,
 
 
 //إذا الـ 10 مشغولين، الطلب بيستنّى دورو بدل ما يفشل

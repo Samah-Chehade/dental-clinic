@@ -1,0 +1,9 @@
+{
+  "name": "dental-clinic",
+  "private": true,
+  "description": "Dental Clinic Booking System: one app for hosting (the server also shows the website)",
+  "scripts": {
+    "build": "npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend",
+    "start": "node backend/src/server.js"
+  }
+}

@@ -4,6 +4,10 @@ import express from 'express'
 import cors from 'cors'
 import 'dotenv/config'
 import { pool } from './db.js'
+import { setupDatabase } from './setup-db.js'
+import path from 'node:path'
+import fs from 'node:fs'
+import { fileURLToPath } from 'node:url'
 import authRoutes from './routes/auth.js'
 import userRoutes from './routes/users.js'
 import hoursRoutes from './routes/hours.js'
@@ -59,6 +63,11 @@ app.use('/api/chatbot', chatbotRoutes)
 app.use('/api/reminders', reminderRoutes)
 app.use('/api/treatments', treatmentRoutes)
 
+// على الـ hosting: السيرفر بيعرض الموقع كمان (فولدر frontend/dist بعد الـ build)
+// على اللابتوب هالفولدر مش موجود، فما بيتغيّر شي
+const site = path.join(path.dirname(fileURLToPath(import.meta.url)), '../../frontend/dist')
+if (fs.existsSync(site)) app.use(express.static(site))
+
 //العنوان مش موجود (404)
 app.use((req, res) => res.status(404).json({ error: 'Not found' }))
 
@@ -73,6 +82,8 @@ app.listen(PORT, async () => {
   console.log(`Server running on http://localhost:${PORT}`)
   try {
     await pool.query('SELECT 1')
+    // إذا الداتابيس فاضية (أوّل مرّة على الـ hosting)، منعمل الجداول
+    await setupDatabase()
     console.log(`Connected to MySQL database "${process.env.DB_NAME || 'dental_clinic'}"`)
     // بعد ما تأكّدنا إنه MySQL شغّال، منشغّل التذكيرات
     startReminders()
