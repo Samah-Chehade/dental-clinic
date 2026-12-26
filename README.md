@@ -158,7 +158,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173
+Then open `http://localhost:5173` in your browser. This address works only on your own computer, while the back end and the front end are both running.
 
 **Sample accounts** (from `seed.sql`, for local testing only): `doctor@clinic.com`, `secretary@clinic.com` and `sara@gmail.com`, all with the password `123456`. Change these passwords before putting the system online.
 
@@ -169,10 +169,3 @@ Open http://localhost:5173
 - Patients can only see their own appointments, treatments and notes
 - All database queries use parameters (no SQL injection)
 - Secret settings live in `.env`, which is never uploaded
-
-## Team
-
-- Samah Chehade
-- Baraa Mokdad
-
-Supervised by Dr. Mohamad El Kadri.
